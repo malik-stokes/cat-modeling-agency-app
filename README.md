@@ -86,6 +86,8 @@ cat-modeling-agency-app/
 
 ## Running the Project
 
+Run the frontend and backend at the same time, each in its own terminal window.
+
 ### Frontend
 
 ```bash
